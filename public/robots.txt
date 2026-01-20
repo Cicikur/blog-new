@@ -1,0 +1,10 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://blog.tether.bet
+
+# Sitemaps
+Sitemap: https://blog.tether.bet/sitemap.xml
+Sitemap: https://blog.tether.bet/server-sitemap.xml

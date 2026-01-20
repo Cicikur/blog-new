@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  background-color: #181a20;
+}
+
+@keyframes ticker {
+  0% {
+    transform: translateX(300%);
+  }
+  100% {
+    transform: translateX(-300%); /* Adjust translation distance as needed */
+  }
+}
+
+.minicard:hover {
+  background-color: #2b2e37;
+
+}
+
+.card:hover {
+  background-color: #2b2e37;
+}
+
+span {
+  background-color: #09090b;
+}
